@@ -11,15 +11,16 @@
 	* [代码片段窗口]()
 	* [属性窗口]()
 	* [大纲窗口]()
-	<details>
-	<summary>* [流程设计窗口]()</summary>
 
-	* [参数]()
-	</details>
+	<details>
+	<summary>流程设计窗口</summary>
+
 	* [参数]()
 	* [变量]()
 	* [导入]()
 	* [流程设计界面缩放]()
+	</details>
+
 	* [控制台]()
 ## RPARobot界面功能
 
