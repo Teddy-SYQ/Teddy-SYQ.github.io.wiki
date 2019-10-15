@@ -1,3 +1,5 @@
+<link href="markdown.css" rel="stylesheet"></link>
+
 ## 软件介绍
 
 ## 环境配置
@@ -13,7 +15,9 @@
 	* [大纲窗口]()
 
 	<details>
-	<summary>流程设计窗口</summary>
+	<summary>
+	流程设计窗口
+	</summary>
 
 	* [参数]()
 	* [变量]()
