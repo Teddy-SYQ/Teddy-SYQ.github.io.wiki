@@ -1,5 +1,3 @@
-<link href="https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/blob/master/markdown.css" rel="stylesheet"></link>
-
 ## 软件介绍
 
 ## 环境配置
