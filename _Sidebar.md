@@ -4,7 +4,7 @@
 
 ## RPAStudio界面功能
 * [创建流程界面介绍](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/%E5%88%9B%E5%BB%BA%E6%B5%81%E7%A8%8B%E7%95%8C%E9%9D%A2%E4%BB%8B%E7%BB%8D)
-* [流程设计界面模块介绍](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/代码片段窗口)
+* [流程设计界面模块介绍]
     * [任务栏窗口]()
 	* [项目列表窗口]()
 	* [活动列表窗口]()
