@@ -460,10 +460,10 @@
 	数据采集
 	</summary>
 	
-	* [添加]()
-	* [清除]()
-	* [存在]()
-	* [移除]()
+	* [添加](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/添加)
+	* [清除](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/清除)
+	* [存在](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/存在)
+	* [移除](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/移除)
 	</details>
 	
 	<details>
@@ -471,10 +471,10 @@
 	调试
 	</summary>
 	
-	* [注释]()
-	* [注释活动]()
-	* [输出日志]()
-	* [Write Line]()
+	* [注释](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/注释)
+	* [注释活动](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/注释活动)
+	* [输出日志](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/输出日志)
+	* [Write Line](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Write Line)
 	</details>
 	
 	<details>
@@ -482,21 +482,21 @@
 	DataTable
 	</summary>
 	
-	* [添加数据列]()
-	* [添加数据行]()
-	* [构建数据表]()
-	* [清除数据表]()
-	* [过滤数据表]()
-	* [生成数据表]()
-	* [获取行数据]()
-	* [附加数据表]()
-	* [查找数据表]()
-	* [合并数据表]()
-	* [输出数据表]()
-	* [删除数据列]()
-	* [删除数据行]()
-	* [删除重复行]()
-	* [排序数据表]()
+	* [添加数据列](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/添加数据列)
+	* [添加数据行](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/添加数据行)
+	* [构建数据表](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/构建数据表)
+	* [清除数据表](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/清除数据表)
+	* [过滤数据表](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/过滤数据表)
+	* [生成数据表](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/生成数据表)
+	* [获取行数据](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/获取行数据)
+	* [附加数据表](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/附加数据表)
+	* [查找数据表](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/查找数据表)
+	* [合并数据表](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/合并数据表)
+	* [输出数据表](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/输出数据表)
+	* [删除数据列](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/删除数据列)
+	* [删除数据行](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/删除数据行)
+	* [删除重复行](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/删除重复行)
+	* [排序数据表](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/排序数据表)
 	</details>
 	
 * [系统]()
