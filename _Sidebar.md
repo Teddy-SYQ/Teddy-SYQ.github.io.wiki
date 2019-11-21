@@ -1,4 +1,5 @@
 ## 软件介绍
+## [Markdown界面功能](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/markdown使用说明)
 
 ## 环境配置
 
