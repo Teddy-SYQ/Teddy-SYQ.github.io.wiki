@@ -16,7 +16,7 @@
 		* [变量]()
 		* [导入]()
 	* [流程设计界面缩放]()
-	* [控制台](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/程序设计)
+	* [控制台]()
 ## RPARobot界面功能
 
 ## 活动功能介绍
