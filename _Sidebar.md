@@ -28,7 +28,7 @@
 		鼠标
 		</summary>
 
-		* [单击]()
+		* [单击](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/鼠标单击)
 		* [双击]()
 		* [悬浮]()
 		</details>
