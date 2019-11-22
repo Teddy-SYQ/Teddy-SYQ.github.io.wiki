@@ -475,7 +475,7 @@
 	* [注释](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/注释)
 	* [注释活动](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/注释活动)
 	* [输出日志](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/输出日志)
-	* [Write Line](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Write Line)
+	* [Write Line](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/输出)
 	</details>
 	
 	<details>
