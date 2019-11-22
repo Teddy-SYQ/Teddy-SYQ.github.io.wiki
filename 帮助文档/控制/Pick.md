@@ -1,7 +1,9 @@
-##**Pick**--<font size=4>提供基于事件的控制流。 该活动执行多个分支中的一个分支来响应某个触发的事件。</font>
-###**杂项**
-- **DisplayName：**活动的显示名称
-###**步骤图解**
+##  **Pick**--<font size=4>提供基于事件的控制流。 该活动执行多个分支中的一个分支来响应某个触发的事件。</font>
+###  **杂项**
+
+- **DisplayName**：活动的显示名称
+
+  ###  **步骤图解**
 1. 将 " Pick " 活动设计器从 "工具箱" 拖放到 工作流设计器 上，之后，它会创建一个 Pick 活动。<br>
 ![](https://raw.githubusercontent.com/wiki/Teddy-SYQ/Teddy-SYQ.github.io/images/控制/Pick1.png)<br>
 

@@ -1,10 +1,11 @@
-##**Parallel For Each**--<font size=4>枚举集合元素并对集合中的每个元素并行执行嵌入语句.</font>
-###**杂项**
-- **CompletionCondition：**在每个迭代完成后计算。 如果其计算结果为 true，则取消已安排的挂起的迭代。 如果未设置此属性，则所有安排的语句都将执行，直至完成为止。
-- **DisplayName:**活动的显示名称。
-- **TypeArgument:**泛型参数T指定的 Values 集合中的项的类型。默认情况下， TypeArgument设置为Object。 若要更改 " ParallelForEach <T\> " 活动设计器中的类型 T，请在属性网格中更改 " TypeArgument " 组合框的值。
-- **Values：**要循环访问的项的集合。 若要设置 Values，请在 " ParallelForEach <T\> 活动设计器" 的 "值" 框中，在 "属性" 窗口的提示文本 "输入 VB 表达式" 或 "值" 框中键入 Visual Basic 表达式。
-###**图片注解**
+##  **Parallel For Each**--<font size=4>枚举集合元素并对集合中的每个元素并行执行嵌入语句.</font>
+###  **杂项**
+
+- **CompletionCondition**：在每个迭代完成后计算。 如果其计算结果为 true，则取消已安排的挂起的迭代。 如果未设置此属性，则所有安排的语句都将执行，直至完成为止。
+- **DisplayName**：活动的显示名称。
+- **TypeArgument**：泛型参数T指定的 Values 集合中的项的类型。默认情况下， TypeArgument设置为Object。 若要更改 " ParallelForEach <T\> " 活动设计器中的类型 T，请在属性网格中更改 " TypeArgument " 组合框的值。
+- **Values**：要循环访问的项的集合。 若要设置 Values，请在 " ParallelForEach <T\> 活动设计器" 的 "值" 框中，在 "属性" 窗口的提示文本 "输入 VB 表达式" 或 "值" 框中键入 Visual Basic 表达式。
+###  **图片注解**
 ![](https://raw.githubusercontent.com/wiki/Teddy-SYQ/Teddy-SYQ.github.io/images/控制/ParallelForEach1.png)<br>
 
 - **item**为集合中的元素，也可自定义名称。<br>
