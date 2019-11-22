@@ -400,7 +400,7 @@
 	</summary>
 	
 	* [Assign](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Assign)
-	* [Cancellation Scope](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/CancellationScope)
+	* [Cancellation Scope](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Cancellation Scope)
 	* [Delay](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Delay)
 	* [Do While](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Do While)
 	* [For Each](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/For Each)
