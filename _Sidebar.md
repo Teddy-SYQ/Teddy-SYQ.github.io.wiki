@@ -421,7 +421,7 @@
 	
 	* [Flow Decision](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Flow Decision)
 	* [Flow Switch](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Flow Switch)
-	* [Flowchart](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Flow Chat)
+	* [Flowchart](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Flow Chart)
 	</details>
 	
 	<details>
