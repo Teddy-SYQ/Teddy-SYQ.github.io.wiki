@@ -190,13 +190,7 @@ markdown中# * >等符号原样显示，不被解析成对应的语法，加 \ �
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3）内容和|之间的多余空格会被忽略，每行第一个|和最后一个|可以省略，-的数量至少有一个。</br>
 
 -  **改变某几行文字的背景色：**可利用
-`<table>
-<tr>
-<td bgcolor =blue>
-更改文字的背景颜色
-</td>
-</tr>
-</table>`</br>
+`<table><tr><td bgcolor =blue>更改文字的背景颜色</td></tr></table>`</br>
 效果如下：</br>
 ![](https://raw.githubusercontent.com/wiki/Teddy-SYQ/Teddy-SYQ.github.io/images/markdowm使用说明li/更改背景色.png)</br>
 
