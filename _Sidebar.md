@@ -400,15 +400,15 @@
 	</summary>
 	
 	* [Assign](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Assign)
-	* [Cancellation Scope](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Cancellation Scope)
+	* [Cancellation Scope](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/CancellationScope)
 	* [Delay](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Delay)
-	* [Do While](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Do While)
-	* [For Each](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/For Each)
+	* [Do While](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/DoWhile)
+	* [For Each](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/ForEach)
 	* [If](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/If)
 	* [Parallel](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Parallel)
-	* [Parallel For Each](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Parallel For Each)
+	* [Parallel For Each](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/ParallelForEach)
 	* [Pick](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Pick)
-	* [Pick Branch](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Pick Branch)
+	* [Pick Branch](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/PickBranch)
 	* [Sequence](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Sequence)
 	* [Switch](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Switch)
 	* [While](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/While)
@@ -419,9 +419,9 @@
 	流程图
 	</summary>
 	
-	* [Flow Decision](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Flow Decision)
-	* [Flow Switch](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Flow Switch)
-	* [Flowchart](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Flow Chart)
+	* [Flow Decision](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/FlowDecision)
+	* [Flow Switch](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/FlowSwitch)
+	* [Flowchart](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/FlowChart)
 	</details>
 	
 	<details>
@@ -430,9 +430,9 @@
 	</summary>
 	
 	* [Rethrow](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Rethrow)
-	* [Terminate Workflow](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Terminate Workflow)
+	* [Terminate Workflow](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/TerminateWorkflow)
 	* [Throw](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Throw)
-	* [Try Catch](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Try Catch)
+	* [Try Catch](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/TryCatch)
 	</details>
 	
 	<details>
@@ -449,7 +449,7 @@
 	状态机
 	</summary>
 	
-	* [Final State](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/Final State)
+	* [Final State](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/FinalState)
 	* [State](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/State)
 	* [StateMachine](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/StateMachine)
 	</details>
