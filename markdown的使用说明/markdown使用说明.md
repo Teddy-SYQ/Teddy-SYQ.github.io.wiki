@@ -191,7 +191,8 @@ markdown中# * >等符号原样显示，不被解析成对应的语法，加 \ �
 
 -  **改变某几行文字的背景色：**可利用
 `<table><tr><td bgcolor =blue>更改文字的背景颜色</td></tr></table>`</br>
-效果如下：</br>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;效果如下：</br>
 ![](https://raw.githubusercontent.com/wiki/Teddy-SYQ/Teddy-SYQ.github.io/images/markdowm使用说明li/更改背景色.png)</br>
 
 
