@@ -1,8 +1,8 @@
 ## **Write Line** -- <font size=4>输出信息</font>
 ### **杂项**
--  **DisplayName：**活动的显示名称的(string类型)。 
+-  **DisplayName**：活动的显示名称的(string类型)。 
 
--  **Text：**填写的文本。注意：要用引号将文本括起来。<br>
+-  **Text**：填写的文本。注意：要用引号将文本括起来。<br>
 
 <font color=red>注意：要为其创建变量。</font><br>
 ![](https://raw.githubusercontent.com/wiki/Teddy-SYQ/Teddy-SYQ.github.io/images/程序设计窗口/WriteLine1.png)<br>
