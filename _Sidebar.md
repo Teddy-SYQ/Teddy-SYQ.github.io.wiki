@@ -55,7 +55,7 @@
 		* [获取文本](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/控制.获取文本)
 		* [设置文本](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/控制.设置文本)
 		* [高亮显示](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/控制.高亮显示)
-		* [选择项目](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki控制.选择项目)
+		* [选择项目](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/控制.选择项目)
 		* [选择多个项目](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/控制.选择多个项目)
 		* [设置焦点](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/控制.设置焦点)
 		</details>
