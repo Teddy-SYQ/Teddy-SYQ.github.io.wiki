@@ -363,7 +363,7 @@
 	
 	* [连接](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/应.数据库.连接)
 	* [关闭连接](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/应.数据库.关闭连接)
-	* [执行非查询](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/执行非查询）
+	* [执行非查询](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/非查询)
 	* [执行查询](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/应.数据库.执行查询)
 	* [插入语句](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/应.数据库.插入语句)
 	* [执行交易](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/应.数据库.执行交易)
