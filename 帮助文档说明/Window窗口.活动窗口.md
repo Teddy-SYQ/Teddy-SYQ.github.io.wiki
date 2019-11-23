@@ -5,9 +5,8 @@
 
   ###  **输出**
  - **窗口**:找到的活动窗口。该字段仅支持Window变量。
- </br>
- - 在红色方框内放置您需要的活动，可放置一个或多个。</br>
-![](https://raw.githubusercontent.com/wiki/Teddy-SYQ/Teddy-SYQ.github.io/images/ui自动化/活动窗口0.png)
+ -  在红色方框内放置您需要的活动，可放置一个或多个。如图所示：</br>
+ - ![](https://raw.githubusercontent.com/wiki/Teddy-SYQ/Teddy-SYQ.github.io/images/ui自动化/活动窗口0.png)
 
 ###  **杂项**
 
