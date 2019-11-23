@@ -27,4 +27,3 @@
 <table><tr><td bgcolor=#DCDCDC
 >注意：调用<font color=blue>执行非查询</font>活动时，需要先配置数据库连接，如图所示：再输入您需要操作的SQL语句。“<font color=blue>打开/保存</font>”活动来打开您需要更改的文档。再将“<font color=blue>全选</font>”活动拖拽至“<font color=blue>do</font>”窗口中调用。</td></tr></table>
 </br>
-###**操作教程：**
