@@ -18,6 +18,10 @@
 		* [导入]()
 	* [流程设计界面缩放]()
 	* [控制台]()
+
+
+## [键值对照表](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/键值对照表)
+
 ## RPARobot界面功能
 
 ## 活动功能介绍
@@ -55,7 +59,7 @@
 		* [获取文本](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/控制.获取文本)
 		* [设置文本](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/控制.设置文本)
 		* [高亮显示](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/控制.高亮显示)
-		* [选择项目](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki控制.选择项目)
+		* [选择项目](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/控制.选择项目)
 		* [选择多个项目](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/控制.选择多个项目)
 		* [设置焦点](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/控制.设置焦点)
 		</details>
@@ -363,7 +367,7 @@
 	
 	* [连接](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/应.数据库.连接)
 	* [关闭连接](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/应.数据库.关闭连接)
-	* [执行非查询](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/应.数据库.执行非查询）
+	* [执行非查询](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/非查询)
 	* [执行查询](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/应.数据库.执行查询)
 	* [插入语句](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/应.数据库.插入语句)
 	* [执行交易](https://github.com/Teddy-SYQ/Teddy-SYQ.github.io/wiki/应.数据库.执行交易)
